@@ -1,8 +1,8 @@
 this goal of this repo is to facilite security monitoring at scale on relevant platforms
 
-security monitoring will when successfull provide DFIR with relevant data before during and after an incident occurs, and provide forensic readiness to organisaton. 
+security monitoring will when successfull provide DFIR with relevant data before during and after an incident occurs, and provide forensic readiness. 
 
-Focus is to provide logs that are needed to detect and determine to what extend a given infratructure was or is compromised, enabling DFIR teams to effectivly close and incident, or subsequently have the data needed to revisit / reopen investigations if new IOC data becomes available. 
+Focus is to provide logs that are needed to detect and determine to what extend a given infratructure was or is compromised, enabling DFIR teams to effectively close an incident, or subsequently have the data needed to revisit / reopen investigations if new IOC data becomes available. 
 
 Guidance
 
@@ -21,9 +21,7 @@ https://github.com/olafhartong/sysmon-modular
 
 Linux Platform
 
-
-
-
+https://github.com/Neo23x0/auditd/blob/master/audit.rules
 
 Resources
 
